@@ -41,6 +41,11 @@
             imgElement.style.maxWidth = "200px";
             preview.appendChild(imgElement);
           };
+
+          reader.onerror = function (error) {
+            console.error("Resim okunurken hata oluştu:", error);
+          };
+
           reader.readAsDataURL(resim);
         }
 
